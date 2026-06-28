@@ -35,7 +35,7 @@ const Header = () => {
                 initial={{ y: -100, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ delay:idx*0.1}}
-                whileHover={{ color: "#ff2b85" }}
+                
               >
                 {list}
               </motion.a>

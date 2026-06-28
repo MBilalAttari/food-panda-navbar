@@ -1,0 +1,36 @@
+.container{
+    position: relative;
+}
+.videoSec{
+    position: relative;
+}
+.video{
+    height: 70vh;
+    width: 100%;
+    object-fit:cover;
+}
+.videoSec::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 70vh;
+    width: 100%;
+    background: linear-gradient(90deg,#00000079,#00000079);
+}
+.head{
+    position: absolute;
+    bottom: 10vh;
+    left: 12vw;
+    color: #fff;
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+.textSec{
+    font-size: 2.5rem;
+    line-height: 1;
+    font-weight: 700;
+    padding: 4rem 12vw;
+    width: 90vw;
+}
